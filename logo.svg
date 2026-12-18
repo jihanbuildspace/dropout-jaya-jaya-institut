@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="52" viewBox="0 0 240 52">
+<rect x="2" y="6" width="40" height="40" rx="12" fill="#1a3a5c"/>
+<path d="M12 21 L22 16 L32 21 L22 26 Z" fill="#fff"/>
+<path d="M16 25 V31 C16 33 28 33 28 31 V25 L22 28 Z" fill="#8fb8e8"/>
+<rect x="33" y="22" width="2" height="10" rx="1" fill="#fff"/>
+<text x="52" y="24" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#1a3a5c">Jaya Jaya</text>
+<text x="52" y="41" font-family="Arial, sans-serif" font-size="12" letter-spacing="2" fill="#6b7f95">INSTITUT</text>
+</svg>
