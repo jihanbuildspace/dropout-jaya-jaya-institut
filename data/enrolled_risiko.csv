@@ -1,0 +1,795 @@
+StudentId,ProgramStudi,BiayaKuliah,Utang,Beasiswa,JenisKelamin,KelompokUsia,WaktuKuliah,StatusPernikahan,LulusSem1,LulusSem2,NilaiMasuk,NilaiSem2,RiskScore,RiskLevel
+1,Social Service,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,1-2,1-2,G4 (130-140),11.0,0.9414,Tinggi
+2,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),13.5,0.3923,Sedang
+3,Oral Hygiene,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,7+,7+,G3 (120-130),11.42,0.0927,Rendah
+4,Social Service,Lunas,Berutang,Penerima,Perempuan,17-19,Pagi,Lajang,5-6,3-4,G5 (>140),11.0,0.3476,Sedang
+5,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,3-4,G4 (130-140),13.0,0.1481,Rendah
+6,Nursing,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,5-6,G2 (110-120),13.72,0.2354,Rendah
+7,Agronomy,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,5-6,5-6,G5 (>140),10.57,0.2497,Rendah
+8,Management,Menunggak,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,3-4,1-2,G4 (130-140),13.5,0.9695,Tinggi
+9,Management (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Malam,Lajang,1-2,3-4,G4 (130-140),14.33,0.7653,Tinggi
+10,Nursing,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),11.83,0.2176,Rendah
+11,Journalism & Communication,Lunas,Tidak berutang,Penerima,Perempuan,20-21,Pagi,Lajang,3-4,3-4,G3 (120-130),11.0,0.6887,Tinggi
+12,Animation & Multimedia Design,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,0,0,G2 (110-120),0.0,0.491,Tinggi
+13,Animation & Multimedia Design,Lunas,Tidak berutang,Penerima,Laki-laki,17-19,Pagi,Lajang,0,0,G3 (120-130),0.0,0.5002,Tinggi
+14,Communication Design,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,1-2,G4 (130-140),10.0,0.9572,Tinggi
+15,Communication Design,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,0,0,G3 (120-130),0.0,0.9993,Tinggi
+16,Tourism,Lunas,Tidak berutang,Bukan penerima,Laki-laki,26-30,Pagi,Lajang,5-6,5-6,G1 (<110),10.8,0.2967,Rendah
+17,Management,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,0,0,G4 (130-140),0.0,0.9978,Tinggi
+18,Tourism,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,3-4,G3 (120-130),11.33,0.4221,Sedang
+19,Management,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,3-4,5-6,G3 (120-130),13.8,0.1951,Rendah
+20,Informatics Engineering,Lunas,Berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,1-2,0,G2 (110-120),0.0,0.9996,Tinggi
+21,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,3-4,G4 (130-140),13.25,0.5812,Tinggi
+22,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G4 (130-140),13.8,0.0658,Rendah
+23,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,3-4,G1 (<110),13.0,0.933,Tinggi
+24,Management,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,3-4,3-4,G2 (110-120),11.0,0.5382,Tinggi
+25,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,7+,G1 (<110),13.0,0.0736,Rendah
+26,Social Service,Lunas,Tidak berutang,Penerima,Perempuan,20-21,Pagi,Lajang,1-2,3-4,G5 (>140),10.75,0.5297,Tinggi
+27,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,3-4,3-4,G2 (110-120),10.67,0.6602,Tinggi
+28,Basic Education,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G5 (>140),13.4,0.2764,Rendah
+29,Nursing,Lunas,Tidak berutang,Penerima,Perempuan,20-21,Pagi,Lajang,5-6,7+,G2 (110-120),12.89,0.0807,Rendah
+30,Management,Menunggak,Berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,0,0,G1 (<110),0.0,0.9999,Tinggi
+31,Animation & Multimedia Design,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,0,0,G3 (120-130),0.0,0.4877,Tinggi
+32,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,5-6,G3 (120-130),10.83,0.8014,Tinggi
+33,Agronomy,Lunas,Berutang,Bukan penerima,Perempuan,31+,Pagi,Duda/Janda,0,0,G5 (>140),0.0,0.9976,Tinggi
+34,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,26-30,Pagi,Lajang,3-4,3-4,G3 (120-130),10.5,0.4353,Sedang
+35,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,3-4,3-4,G3 (120-130),13.5,0.2085,Rendah
+36,Management (malam),Lunas,Tidak berutang,Penerima,Perempuan,26-30,Malam,Lajang,5-6,5-6,G4 (130-140),13.17,0.0548,Rendah
+37,Social Service,Menunggak,Berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,7+,3-4,G3 (120-130),10.0,0.9566,Tinggi
+38,Social Service (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Malam,Lajang,1-2,1-2,G3 (120-130),10.0,0.9008,Tinggi
+39,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Pagi,Lajang,3-4,3-4,G1 (<110),11.33,0.1838,Rendah
+40,Oral Hygiene,Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,5-6,7+,G5 (>140),13.31,0.1158,Rendah
+41,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,7+,G2 (110-120),11.46,0.078,Rendah
+42,Animation & Multimedia Design,Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,7+,7+,G5 (>140),13.56,0.8991,Tinggi
+43,Communication Design,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),12.4,0.2177,Rendah
+44,Journalism & Communication,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,1-2,0,G3 (120-130),0.0,0.9988,Tinggi
+45,Communication Design,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G2 (110-120),12.5,0.0739,Rendah
+46,Nursing,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,7+,7+,G5 (>140),13.78,0.0122,Rendah
+47,Communication Design,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G2 (110-120),12.33,0.0752,Rendah
+48,Agronomy,Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,5-6,5-6,G4 (130-140),13.0,0.1049,Rendah
+49,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,3-4,G2 (110-120),11.0,0.5933,Tinggi
+50,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,5-6,G5 (>140),13.08,0.2672,Rendah
+51,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,3-4,G3 (120-130),13.0,0.6064,Tinggi
+52,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),11.4,0.5057,Tinggi
+53,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G4 (130-140),11.6,0.0823,Rendah
+54,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),12.67,0.5285,Tinggi
+55,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,3-4,G3 (120-130),12.0,0.4267,Sedang
+56,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,26-30,Pagi,Lajang,3-4,1-2,G3 (120-130),12.0,0.8103,Tinggi
+57,Social Service,Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Pagi,Lajang,7+,7+,G1 (<110),12.31,0.6544,Tinggi
+58,Social Service (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Malam,Lajang,5-6,3-4,G1 (<110),11.25,0.2248,Rendah
+59,Agronomy,Lunas,Berutang,Penerima,Perempuan,26-30,Pagi,Lajang,0,0,G3 (120-130),0.0,0.9993,Tinggi
+60,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,3-4,3-4,G2 (110-120),11.0,0.5137,Tinggi
+61,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G4 (130-140),13.98,0.3536,Sedang
+62,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,1-2,5-6,G4 (130-140),11.2,0.3988,Sedang
+63,Management (malam),Lunas,Tidak berutang,Penerima,Perempuan,31+,Malam,Cerai,3-4,3-4,G5 (>140),10.83,0.242,Rendah
+64,Social Service (malam),Lunas,Berutang,Bukan penerima,Perempuan,31+,Malam,Menikah,7+,7+,G1 (<110),12.8,0.261,Rendah
+65,Basic Education,Menunggak,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,7+,5-6,G2 (110-120),13.33,0.7572,Tinggi
+66,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,1-2,G4 (130-140),13.5,0.7724,Tinggi
+67,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,7+,G1 (<110),13.75,0.0643,Rendah
+68,Social Service,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,3-4,G3 (120-130),10.33,0.6509,Tinggi
+69,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,5-6,5-6,G3 (120-130),12.4,0.6015,Tinggi
+70,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,3-4,1-2,G4 (130-140),11.0,0.9455,Tinggi
+71,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,26-30,Pagi,Lajang,5-6,5-6,G4 (130-140),12.14,0.6576,Tinggi
+72,Communication Design,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,5-6,3-4,G3 (120-130),11.2,0.2821,Rendah
+73,Tourism,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,3-4,3-4,G3 (120-130),10.33,0.8619,Tinggi
+74,Journalism & Communication,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,3-4,G2 (110-120),11.0,0.8104,Tinggi
+75,Tourism,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,3-4,G3 (120-130),12.75,0.2023,Rendah
+76,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,3-4,1-2,G2 (110-120),10.67,0.8564,Tinggi
+77,Tourism,Lunas,Tidak berutang,Penerima,Perempuan,20-21,Pagi,Lajang,3-4,5-6,G2 (110-120),10.5,0.1015,Rendah
+78,Oral Hygiene,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,0,1-2,G1 (<110),16.0,0.7421,Tinggi
+79,Equinculture,Lunas,Berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,1-2,3-4,G3 (120-130),12.0,0.9633,Tinggi
+80,Tourism,Lunas,Tidak berutang,Penerima,Perempuan,20-21,Pagi,Lajang,5-6,5-6,G2 (110-120),12.8,0.105,Rendah
+81,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,3-4,G4 (130-140),11.25,0.2151,Rendah
+82,Social Service,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,3-4,G3 (120-130),10.4,0.3213,Sedang
+83,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,7+,G4 (130-140),12.62,0.2343,Rendah
+84,Social Service,Lunas,Tidak berutang,Penerima,Perempuan,20-21,Pagi,Lajang,5-6,5-6,G2 (110-120),11.8,0.1024,Rendah
+85,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,1-2,G4 (130-140),13.0,0.6292,Tinggi
+86,Veterinary Nursing,Lunas,Berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,5-6,3-4,G1 (<110),11.4,0.6949,Tinggi
+87,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G2 (110-120),12.83,0.4063,Sedang
+88,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,3-4,5-6,G3 (120-130),12.6,0.2357,Rendah
+89,Communication Design,Menunggak,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,3-4,G4 (130-140),10.83,0.8592,Tinggi
+90,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,26-30,Pagi,Lajang,3-4,3-4,G5 (>140),12.52,0.8911,Tinggi
+91,Biofuel Production Tech.,Lunas,Tidak berutang,Bukan penerima,Perempuan,26-30,Pagi,Lajang,7+,5-6,G5 (>140),13.8,0.337,Sedang
+92,Communication Design,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,0,G3 (120-130),0.0,0.9929,Tinggi
+93,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,1-2,3-4,G1 (<110),10.5,0.9738,Tinggi
+94,Management,Lunas,Tidak berutang,Penerima,Laki-laki,17-19,Pagi,Lajang,3-4,3-4,G2 (110-120),11.67,0.5428,Tinggi
+95,Management,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,5-6,1-2,G2 (110-120),12.0,0.5964,Tinggi
+96,Informatics Engineering,Lunas,Tidak berutang,Penerima,Laki-laki,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),12.6,0.235,Rendah
+97,Management,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,3-4,3-4,G3 (120-130),11.0,0.5419,Tinggi
+98,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,5-6,1-2,G5 (>140),13.5,0.8734,Tinggi
+99,Advertising & Marketing Mgmt,Lunas,Berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,5-6,1-2,G4 (130-140),14.5,0.8833,Tinggi
+100,Nursing,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,5-6,G4 (130-140),13.5,0.3341,Sedang
+101,Management,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,3-4,3-4,G2 (110-120),12.0,0.7572,Tinggi
+102,Tourism,Lunas,Berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,3-4,3-4,G3 (120-130),10.67,0.9579,Tinggi
+103,Equinculture,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,1-2,3-4,G5 (>140),12.67,0.8364,Tinggi
+104,Management,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,3-4,5-6,G2 (110-120),10.83,0.2734,Rendah
+105,Management (malam),Lunas,Tidak berutang,Penerima,Perempuan,26-30,Malam,Lajang,5-6,5-6,G5 (>140),10.2,0.1598,Rendah
+106,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),13.29,0.1099,Rendah
+107,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,5-6,G3 (120-130),11.7,0.4601,Tinggi
+108,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,3-4,G4 (130-140),13.0,0.5315,Tinggi
+109,Agronomy,Lunas,Berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,5-6,G2 (110-120),14.0,0.2669,Rendah
+110,Nursing,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),11.98,0.3116,Sedang
+111,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,3-4,5-6,G2 (110-120),13.2,0.142,Rendah
+112,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,3-4,G4 (130-140),11.75,0.4217,Sedang
+113,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,3-4,G1 (<110),13.0,0.6692,Tinggi
+114,Management (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,26-30,Malam,Lajang,3-4,3-4,G3 (120-130),11.4,0.5836,Tinggi
+115,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,1-2,G2 (110-120),11.0,0.7534,Tinggi
+116,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,1-2,3-4,G3 (120-130),12.33,0.6784,Tinggi
+117,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,7+,7+,G4 (130-140),14.27,0.0299,Rendah
+118,Management,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,1-2,3-4,G4 (130-140),13.33,0.4785,Tinggi
+119,Social Service,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,1-2,G3 (120-130),10.0,0.8199,Tinggi
+120,Veterinary Nursing,Menunggak,Tidak berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,7+,5-6,G5 (>140),13.5,0.9463,Tinggi
+121,Social Service,Lunas,Berutang,Penerima,Perempuan,17-19,Pagi,Lajang,5-6,3-4,G2 (110-120),10.0,0.6076,Tinggi
+122,Social Service,Lunas,Berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,1-2,G3 (120-130),10.0,0.842,Tinggi
+123,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G2 (110-120),11.71,0.2259,Rendah
+124,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,3-4,G3 (120-130),12.0,0.6856,Tinggi
+125,Tourism,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,5-6,3-4,G3 (120-130),13.0,0.2786,Rendah
+126,Tourism,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,3-4,5-6,G4 (130-140),10.8,0.4517,Sedang
+127,Veterinary Nursing,Menunggak,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,5-6,3-4,G3 (120-130),12.0,0.9532,Tinggi
+128,Management (malam),Lunas,Tidak berutang,Bukan penerima,Laki-laki,31+,Malam,Menikah,5-6,5-6,G3 (120-130),17.6,0.1646,Rendah
+129,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,5-6,G4 (130-140),12.4,0.4047,Sedang
+130,Tourism,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,5-6,5-6,G2 (110-120),12.0,0.0787,Rendah
+131,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,3-4,5-6,G4 (130-140),11.2,0.559,Tinggi
+132,Journalism & Communication,Lunas,Tidak berutang,Bukan penerima,Laki-laki,31+,Pagi,Lajang,7+,5-6,G2 (110-120),12.33,0.7369,Tinggi
+133,Animation & Multimedia Design,Lunas,Berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,7+,7+,G5 (>140),11.18,0.3439,Sedang
+134,Animation & Multimedia Design,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,0,0,G5 (>140),0.0,0.6734,Tinggi
+135,Management,Lunas,Berutang,Bukan penerima,Laki-laki,31+,Pagi,Lajang,1-2,1-2,G1 (<110),10.0,0.9912,Tinggi
+136,Management,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,5-6,5-6,G2 (110-120),11.2,0.1193,Rendah
+137,Equinculture,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,3-4,3-4,G5 (>140),12.4,0.4254,Sedang
+138,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,7+,G4 (130-140),13.29,0.1206,Rendah
+139,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,3-4,G3 (120-130),12.2,0.4867,Tinggi
+140,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,5-6,G2 (110-120),14.33,0.4062,Sedang
+141,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),13.34,0.3255,Sedang
+142,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,3-4,G4 (130-140),12.75,0.5492,Tinggi
+143,Communication Design,Menunggak,Tidak berutang,Penerima,Perempuan,22-25,Pagi,Lajang,5-6,3-4,G3 (120-130),12.0,0.6965,Tinggi
+144,Management,Lunas,Berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,1-2,3-4,G2 (110-120),10.0,0.9318,Tinggi
+145,Equinculture,Menunggak,Berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,5-6,3-4,G5 (>140),13.0,0.9544,Tinggi
+146,Communication Design,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,5-6,G3 (120-130),11.5,0.0803,Rendah
+147,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,3-4,G2 (110-120),12.67,0.4312,Sedang
+148,Communication Design,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,5-6,G4 (130-140),11.5,0.0874,Rendah
+149,Nursing,Menunggak,Tidak berutang,Penerima,Perempuan,20-21,Pagi,Lajang,7+,7+,G3 (120-130),13.16,0.4042,Sedang
+150,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,5-6,G4 (130-140),13.2,0.1692,Rendah
+151,Equinculture,Lunas,Berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,1-2,G2 (110-120),12.5,0.8857,Tinggi
+152,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,3-4,1-2,G3 (120-130),11.0,0.9155,Tinggi
+153,Oral Hygiene,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,5-6,1-2,G3 (120-130),13.5,0.9708,Tinggi
+154,Management,Menunggak,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,3-4,3-4,G2 (110-120),14.0,0.8499,Tinggi
+155,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,5-6,G2 (110-120),12.71,0.1123,Rendah
+156,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,5-6,3-4,G2 (110-120),11.25,0.8056,Tinggi
+157,Informatics Engineering,Menunggak,Berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,0,0,G3 (120-130),0.0,1.0,Tinggi
+158,Oral Hygiene,Lunas,Tidak berutang,Penerima,Laki-laki,20-21,Pagi,Lajang,5-6,5-6,G4 (130-140),11.58,0.3685,Sedang
+159,Tourism,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,3-4,G2 (110-120),11.0,0.3006,Sedang
+160,Social Service,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,3-4,3-4,G3 (120-130),10.0,0.7102,Tinggi
+161,Management (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Malam,Cerai,1-2,3-4,G1 (<110),11.33,0.8199,Tinggi
+162,Social Service (malam),Lunas,Berutang,Bukan penerima,Perempuan,31+,Malam,Menikah,7+,5-6,G1 (<110),12.17,0.3713,Sedang
+163,Veterinary Nursing,Lunas,Berutang,Bukan penerima,Perempuan,26-30,Pagi,Lajang,0,0,G3 (120-130),0.0,0.9998,Tinggi
+164,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,1-2,1-2,G3 (120-130),12.5,0.8886,Tinggi
+165,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Pagi,Lajang,7+,7+,G3 (120-130),11.71,0.2658,Rendah
+166,Management (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Malam,Lajang,5-6,7+,G5 (>140),13.43,0.1041,Rendah
+167,Journalism & Communication,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,3-4,G4 (130-140),12.25,0.3788,Sedang
+168,Social Service,Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Pagi,Menikah,0,0,G3 (120-130),0.0,0.9971,Tinggi
+169,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,1-2,1-2,G5 (>140),12.5,0.9444,Tinggi
+170,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,3-4,1-2,G2 (110-120),10.5,0.9626,Tinggi
+171,Informatics Engineering,Menunggak,Berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,3-4,3-4,G2 (110-120),10.33,0.9973,Tinggi
+172,Management (malam),Lunas,Tidak berutang,Penerima,Laki-laki,31+,Malam,Menikah,3-4,5-6,G2 (110-120),11.4,0.2505,Rendah
+173,Management (malam),Lunas,Tidak berutang,Bukan penerima,Laki-laki,31+,Malam,Menikah,3-4,3-4,G5 (>140),10.83,0.5791,Tinggi
+174,Nursing,Lunas,Tidak berutang,Penerima,Perempuan,20-21,Pagi,Lajang,5-6,5-6,G1 (<110),13.55,0.1111,Rendah
+175,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,5-6,1-2,G3 (120-130),11.5,0.8196,Tinggi
+176,Basic Education,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,3-4,3-4,G2 (110-120),10.75,0.6041,Tinggi
+177,Communication Design,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G2 (110-120),14.0,0.0227,Rendah
+178,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),10.6,0.463,Tinggi
+179,Basic Education,Lunas,Berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,3-4,G5 (>140),11.75,0.8777,Tinggi
+180,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,5-6,G5 (>140),12.5,0.5266,Tinggi
+181,Communication Design,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,3-4,G2 (110-120),12.6,0.5276,Tinggi
+182,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G1 (<110),13.33,0.5997,Tinggi
+183,Animation & Multimedia Design,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,0,0,G4 (130-140),0.0,0.5042,Tinggi
+184,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,3-4,G2 (110-120),10.25,0.8737,Tinggi
+185,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,7+,G2 (110-120),10.57,0.8226,Tinggi
+186,Nursing,Lunas,Tidak berutang,Penerima,Perempuan,20-21,Pagi,Lajang,5-6,5-6,G1 (<110),12.5,0.1209,Rendah
+187,Management (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Malam,Lajang,3-4,3-4,G4 (130-140),11.33,0.7499,Tinggi
+188,Oral Hygiene,Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,7+,5-6,G5 (>140),11.7,0.6214,Tinggi
+189,Social Service,Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,3-4,5-6,G4 (130-140),16.4,0.2047,Rendah
+190,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,3-4,G4 (130-140),10.67,0.518,Tinggi
+191,Management,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,5-6,3-4,G3 (120-130),11.0,0.2711,Rendah
+192,Management,Lunas,Tidak berutang,Penerima,Perempuan,20-21,Pagi,Lajang,3-4,3-4,G3 (120-130),12.62,0.246,Rendah
+193,Animation & Multimedia Design,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,0,0,G4 (130-140),0.0,0.4806,Tinggi
+194,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G2 (110-120),12.17,0.4265,Sedang
+195,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,3-4,G1 (<110),14.43,0.6056,Tinggi
+196,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),13.76,0.3521,Sedang
+197,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,3-4,G2 (110-120),12.0,0.2819,Rendah
+198,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Pagi,Cerai,3-4,7+,G3 (120-130),12.64,0.2347,Rendah
+199,Management (malam),Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Malam,Lajang,3-4,5-6,G2 (110-120),12.67,0.306,Sedang
+200,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G1 (<110),11.93,0.2862,Rendah
+201,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Pagi,Menikah,7+,7+,G2 (110-120),12.97,0.0723,Rendah
+202,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,7+,G3 (120-130),12.71,0.2989,Rendah
+203,Agronomy,Lunas,Berutang,Bukan penerima,Perempuan,31+,Pagi,Menikah,5-6,5-6,G2 (110-120),12.9,0.2101,Rendah
+204,Social Service,Lunas,Tidak berutang,Penerima,Perempuan,20-21,Pagi,Lajang,3-4,5-6,G2 (110-120),11.5,0.1188,Rendah
+205,Nursing,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,5-6,7+,G3 (120-130),12.23,0.0358,Rendah
+206,Veterinary Nursing,Lunas,Berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,7+,5-6,G4 (130-140),12.2,0.8551,Tinggi
+207,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,1-2,1-2,G1 (<110),10.0,0.9941,Tinggi
+208,Advertising & Marketing Mgmt,Lunas,Berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,1-2,1-2,G4 (130-140),11.0,0.9958,Tinggi
+209,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,0,3-4,G5 (>140),14.75,0.6228,Tinggi
+210,Management (malam),Lunas,Berutang,Bukan penerima,Perempuan,22-25,Malam,Lajang,7+,5-6,G4 (130-140),12.6,0.9485,Tinggi
+211,Journalism & Communication,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G2 (110-120),12.43,0.1606,Rendah
+212,Social Service (malam),Lunas,Tidak berutang,Penerima,Laki-laki,22-25,Malam,Lajang,3-4,3-4,G2 (110-120),11.5,0.3559,Sedang
+213,Communication Design,Lunas,Tidak berutang,Penerima,Laki-laki,20-21,Pagi,Lajang,5-6,5-6,G4 (130-140),13.8,0.0928,Rendah
+214,Informatics Engineering,Lunas,Tidak berutang,Penerima,Laki-laki,17-19,Pagi,Lajang,3-4,5-6,G2 (110-120),13.62,0.2221,Rendah
+215,Tourism,Lunas,Tidak berutang,Bukan penerima,Laki-laki,26-30,Pagi,Lajang,3-4,3-4,G3 (120-130),12.0,0.8239,Tinggi
+216,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,3-4,G2 (110-120),12.0,0.5422,Tinggi
+217,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,3-4,G2 (110-120),11.75,0.4358,Sedang
+218,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,5-6,G2 (110-120),14.0,0.3996,Sedang
+219,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,1-2,G2 (110-120),12.0,0.7501,Tinggi
+220,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,3-4,1-2,G1 (<110),12.67,0.8406,Tinggi
+221,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,3-4,G2 (110-120),13.75,0.5759,Tinggi
+222,Social Service,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,3-4,3-4,G1 (<110),12.0,0.4637,Tinggi
+223,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),10.4,0.6356,Tinggi
+224,Nursing,Lunas,Tidak berutang,Penerima,Perempuan,26-30,Pagi,Lajang,5-6,5-6,G3 (120-130),11.69,0.123,Rendah
+225,Management,Menunggak,Berutang,Penerima,Perempuan,17-19,Pagi,Lajang,5-6,3-4,G5 (>140),12.0,0.8516,Tinggi
+226,Nursing,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,5-6,7+,G3 (120-130),12.5,0.0548,Rendah
+227,Veterinary Nursing,Menunggak,Berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,7+,7+,G5 (>140),13.33,0.7222,Tinggi
+228,Social Service,Lunas,Tidak berutang,Penerima,Perempuan,20-21,Pagi,Lajang,5-6,5-6,G1 (<110),11.17,0.057,Rendah
+229,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,5-6,G3 (120-130),12.67,0.1112,Rendah
+230,Management,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,3-4,G3 (120-130),12.5,0.3212,Sedang
+231,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,3-4,3-4,G2 (110-120),10.6,0.5791,Tinggi
+232,Equinculture,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,5-6,G4 (130-140),13.0,0.1195,Rendah
+233,Animation & Multimedia Design,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,0,0,G4 (130-140),0.0,0.4845,Tinggi
+234,Journalism & Communication,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),10.8,0.339,Sedang
+235,Journalism & Communication,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,3-4,3-4,G3 (120-130),11.67,0.6499,Tinggi
+236,Management,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,5-6,3-4,G3 (120-130),12.67,0.2072,Rendah
+237,Equinculture,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,5-6,G3 (120-130),13.4,0.1945,Rendah
+238,Tourism,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,1-2,G4 (130-140),13.5,0.729,Tinggi
+239,Social Service,Lunas,Tidak berutang,Penerima,Perempuan,20-21,Pagi,Duda/Janda,3-4,3-4,G4 (130-140),12.25,0.2929,Rendah
+240,Tourism,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),11.0,0.0775,Rendah
+241,Nursing,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),12.88,0.135,Rendah
+242,Informatics Engineering,Lunas,Berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,1-2,1-2,G5 (>140),11.0,0.9773,Tinggi
+243,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,3-4,3-4,G2 (110-120),12.25,0.5739,Tinggi
+244,Management,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,5-6,3-4,G2 (110-120),13.0,0.1996,Rendah
+245,Nursing,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,5-6,G2 (110-120),12.04,0.3537,Sedang
+246,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,3-4,1-2,G3 (120-130),10.0,0.9689,Tinggi
+247,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,3-4,3-4,G3 (120-130),12.0,0.4943,Tinggi
+248,Tourism,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,5-6,5-6,G4 (130-140),10.4,0.291,Rendah
+249,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Menikah,3-4,3-4,G3 (120-130),14.25,0.6339,Tinggi
+250,Management,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,3-4,G3 (120-130),11.4,0.3458,Sedang
+251,Agronomy,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,3-4,5-6,G3 (120-130),11.5,0.3705,Sedang
+252,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,3-4,1-2,G3 (120-130),12.5,0.9307,Tinggi
+253,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Penerima,Perempuan,22-25,Pagi,Lajang,5-6,5-6,G1 (<110),12.2,0.1623,Rendah
+254,Agronomy,Lunas,Tidak berutang,Bukan penerima,Laki-laki,26-30,Pagi,Cerai,5-6,5-6,G5 (>140),12.33,0.1033,Rendah
+255,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Pagi,Menikah,5-6,5-6,G5 (>140),10.84,0.5387,Tinggi
+256,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,26-30,Pagi,Lajang,7+,7+,G3 (120-130),12.46,0.1742,Rendah
+257,Management (malam),Lunas,Tidak berutang,Penerima,Perempuan,31+,Malam,Lajang,3-4,3-4,G5 (>140),10.5,0.3544,Sedang
+258,Management (malam),Lunas,Tidak berutang,Bukan penerima,Laki-laki,31+,Malam,Menikah,3-4,3-4,G5 (>140),12.5,0.623,Tinggi
+259,Animation & Multimedia Design,Lunas,Tidak berutang,Penerima,Laki-laki,20-21,Pagi,Lajang,0,0,G5 (>140),0.0,0.3445,Sedang
+260,Animation & Multimedia Design,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,0,0,G5 (>140),0.0,0.568,Tinggi
+261,Agronomy,Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Pagi,Cerai,1-2,3-4,G1 (<110),13.0,0.8556,Tinggi
+262,Informatics Engineering,Lunas,Berutang,Bukan penerima,Laki-laki,26-30,Pagi,Lajang,3-4,3-4,G5 (>140),16.2,0.9366,Tinggi
+263,Management (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Malam,Menikah,3-4,5-6,G4 (130-140),12.5,0.4649,Tinggi
+264,Journalism & Communication,Menunggak,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),11.8,0.8181,Tinggi
+265,Management,Lunas,Berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,0,0,G5 (>140),0.0,0.9994,Tinggi
+266,Biofuel Production Tech.,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,7+,3-4,G1 (<110),12.75,0.4106,Sedang
+267,Equinculture,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,3-4,G3 (120-130),14.25,0.6053,Tinggi
+268,Equinculture,Menunggak,Berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,3-4,1-2,G4 (130-140),11.0,0.9987,Tinggi
+269,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,3-4,G1 (<110),14.0,0.2653,Rendah
+270,Oral Hygiene,Lunas,Berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,0,1-2,G4 (130-140),11.67,0.9945,Tinggi
+271,Social Service (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Malam,Menikah,7+,7+,G2 (110-120),13.86,0.0374,Rendah
+272,Management (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,26-30,Malam,Lajang,3-4,3-4,G3 (120-130),13.0,0.4214,Sedang
+273,Animation & Multimedia Design,Lunas,Tidak berutang,Penerima,Laki-laki,17-19,Pagi,Lajang,0,0,G5 (>140),0.0,0.414,Sedang
+274,Communication Design,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,1-2,3-4,G3 (120-130),11.0,0.839,Tinggi
+275,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,3-4,G4 (130-140),12.25,0.2679,Rendah
+276,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,5-6,3-4,G2 (110-120),10.8,0.8247,Tinggi
+277,Management,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,3-4,1-2,G3 (120-130),10.33,0.7883,Tinggi
+278,Management,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,1-2,3-4,G2 (110-120),11.75,0.673,Tinggi
+279,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,3-4,3-4,G3 (120-130),11.0,0.3484,Sedang
+280,Nursing,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,5-6,5-6,G1 (<110),12.5,0.3674,Sedang
+281,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,5-6,3-4,G2 (110-120),14.25,0.4097,Sedang
+282,Tourism,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,3-4,G3 (120-130),10.33,0.6977,Tinggi
+283,Agronomy,Lunas,Berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,7+,7+,G3 (120-130),11.62,0.4868,Tinggi
+284,Journalism & Communication,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),13.6,0.3095,Sedang
+285,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),12.4,0.1184,Rendah
+286,Social Service (malam),Lunas,Tidak berutang,Bukan penerima,Laki-laki,31+,Malam,Lajang,7+,7+,G1 (<110),12.82,0.0606,Rendah
+287,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,7+,7+,G3 (120-130),14.51,0.0808,Rendah
+288,Management (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,26-30,Malam,Lajang,5-6,5-6,G2 (110-120),14.0,0.1791,Rendah
+289,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,3-4,1-2,G3 (120-130),10.5,0.6267,Tinggi
+290,Animation & Multimedia Design,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,0,0,G5 (>140),0.0,0.4904,Tinggi
+291,Journalism & Communication,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G4 (130-140),15.0,0.1622,Rendah
+292,Management (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Malam,Lajang,3-4,3-4,G3 (120-130),11.0,0.4761,Tinggi
+293,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,3-4,1-2,G3 (120-130),14.0,0.9197,Tinggi
+294,Journalism & Communication,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,3-4,3-4,G1 (<110),12.67,0.7933,Tinggi
+295,Animation & Multimedia Design,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,0,0,G3 (120-130),0.0,0.5888,Tinggi
+296,Management,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,3-4,G3 (120-130),12.4,0.2068,Rendah
+297,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,1-2,3-4,G4 (130-140),11.0,0.8988,Tinggi
+298,Management,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,3-4,3-4,G2 (110-120),12.25,0.3543,Sedang
+299,Management (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Malam,Lajang,3-4,7+,G3 (120-130),12.0,0.2616,Rendah
+300,Veterinary Nursing,Menunggak,Berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,3-4,1-2,G4 (130-140),11.5,0.9948,Tinggi
+301,Nursing,Lunas,Tidak berutang,Penerima,Laki-laki,31+,Pagi,Menikah,1-2,1-2,G3 (120-130),10.0,0.9979,Tinggi
+302,Equinculture,Lunas,Tidak berutang,Penerima,Perempuan,20-21,Pagi,Lajang,3-4,3-4,G3 (120-130),10.75,0.5774,Tinggi
+303,Social Service (malam),Lunas,Tidak berutang,Bukan penerima,Laki-laki,31+,Malam,Menikah,7+,7+,G5 (>140),11.0,0.4,Sedang
+304,Nursing,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,7+,G2 (110-120),13.75,0.1538,Rendah
+305,Tourism,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,1-2,G2 (110-120),12.0,0.8718,Tinggi
+306,Agronomy,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,7+,3-4,G2 (110-120),12.25,0.8202,Tinggi
+307,Communication Design,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,5-6,3-4,G4 (130-140),12.0,0.5969,Tinggi
+308,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,0,1-2,G5 (>140),10.5,0.9819,Tinggi
+309,Informatics Engineering,Menunggak,Tidak berutang,Penerima,Laki-laki,17-19,Pagi,Lajang,5-6,5-6,G5 (>140),14.2,0.5894,Tinggi
+310,Animation & Multimedia Design,Lunas,Berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,7+,7+,G5 (>140),12.27,0.4537,Sedang
+311,Tourism,Menunggak,Tidak berutang,Bukan penerima,Laki-laki,26-30,Pagi,Lajang,7+,5-6,G5 (>140),13.67,0.466,Tinggi
+312,Management,Lunas,Berutang,Bukan penerima,Laki-laki,31+,Pagi,Lajang,3-4,3-4,G2 (110-120),10.33,0.9967,Tinggi
+313,Basic Education,Lunas,Tidak berutang,Penerima,Perempuan,22-25,Pagi,Lajang,3-4,5-6,G3 (120-130),12.0,0.5025,Tinggi
+314,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,1-2,3-4,G4 (130-140),10.0,0.629,Tinggi
+315,Agronomy,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,5-6,3-4,G4 (130-140),12.0,0.5678,Tinggi
+316,Tourism,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,3-4,G2 (110-120),10.0,0.7867,Tinggi
+317,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,5-6,5-6,G4 (130-140),12.25,0.286,Rendah
+318,Management,Lunas,Berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,3-4,1-2,G2 (110-120),12.0,0.9317,Tinggi
+319,Management,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,3-4,3-4,G1 (<110),11.5,0.5607,Tinggi
+320,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,3-4,5-6,G2 (110-120),12.33,0.4067,Sedang
+321,Informatics Engineering,Lunas,Tidak berutang,Penerima,Laki-laki,17-19,Pagi,Lajang,5-6,3-4,G2 (110-120),11.5,0.5119,Tinggi
+322,Informatics Engineering,Menunggak,Tidak berutang,Penerima,Laki-laki,17-19,Pagi,Lajang,5-6,3-4,G3 (120-130),12.0,0.8169,Tinggi
+323,Agronomy,Lunas,Berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,5-6,5-6,G4 (130-140),13.73,0.2171,Rendah
+324,Veterinary Nursing,Menunggak,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,3-4,G3 (120-130),11.67,0.9584,Tinggi
+325,Nursing,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,3-4,5-6,G2 (110-120),11.1,0.3739,Sedang
+326,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,1-2,0,G4 (130-140),0.0,0.9969,Tinggi
+327,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,3-4,1-2,G2 (110-120),10.5,0.8371,Tinggi
+328,Management,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,3-4,5-6,G3 (120-130),12.0,0.0573,Rendah
+329,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Pagi,Menikah,5-6,5-6,G1 (<110),12.16,0.6136,Tinggi
+330,Management,Lunas,Berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,5-6,5-6,G3 (120-130),11.4,0.349,Sedang
+331,Tourism,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,3-4,3-4,G3 (120-130),11.0,0.732,Tinggi
+332,Management (malam),Lunas,Tidak berutang,Bukan penerima,Laki-laki,26-30,Malam,Menikah,1-2,1-2,G3 (120-130),12.5,0.7904,Tinggi
+333,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,31+,Pagi,Lajang,0,1-2,G3 (120-130),11.0,0.9959,Tinggi
+334,Informatics Engineering,Lunas,Berutang,Bukan penerima,Laki-laki,31+,Pagi,Menikah,5-6,5-6,G5 (>140),14.64,0.7547,Tinggi
+335,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Pagi,Menikah,3-4,3-4,G2 (110-120),11.72,0.9367,Tinggi
+336,Animation & Multimedia Design,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,0,0,G5 (>140),0.0,0.4818,Tinggi
+337,Communication Design,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,1-2,3-4,G4 (130-140),11.0,0.872,Tinggi
+338,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,3-4,1-2,G1 (<110),11.5,0.8238,Tinggi
+339,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G1 (<110),11.0,0.6154,Tinggi
+340,Advertising & Marketing Mgmt,Lunas,Berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,5-6,G1 (<110),14.6,0.4868,Tinggi
+341,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,1-2,G4 (130-140),13.5,0.7711,Tinggi
+342,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,3-4,G4 (130-140),10.0,0.8379,Tinggi
+343,Communication Design,Menunggak,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),13.0,0.4917,Tinggi
+344,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G4 (130-140),12.46,0.6515,Tinggi
+345,Social Service,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,1-2,G3 (120-130),11.5,0.6592,Tinggi
+346,Veterinary Nursing,Menunggak,Berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,7+,5-6,G3 (120-130),13.0,0.9642,Tinggi
+347,Nursing,Lunas,Tidak berutang,Penerima,Perempuan,20-21,Pagi,Lajang,0,0,G3 (120-130),0.0,0.9996,Tinggi
+348,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,5-6,G3 (120-130),11.6,0.1877,Rendah
+349,Basic Education,Lunas,Berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,3-4,G3 (120-130),10.67,0.9714,Tinggi
+350,Social Service,Lunas,Berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,7+,3-4,G2 (110-120),11.0,0.9921,Tinggi
+351,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,7+,G1 (<110),12.62,0.1584,Rendah
+352,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,3-4,G4 (130-140),13.0,0.4275,Sedang
+353,Management (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Malam,Menikah,0,0,G3 (120-130),0.0,0.9984,Tinggi
+354,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,5-6,G2 (110-120),12.2,0.3535,Sedang
+355,Social Service (malam),Lunas,Berutang,Bukan penerima,Perempuan,22-25,Malam,Lajang,5-6,3-4,G2 (110-120),11.75,0.4779,Tinggi
+356,Tourism,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,5-6,G1 (<110),13.0,0.1868,Rendah
+357,Management (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Malam,Menikah,1-2,3-4,G5 (>140),11.75,0.6685,Tinggi
+358,Animation & Multimedia Design,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,0,0,G4 (130-140),0.0,0.5631,Tinggi
+359,Nursing,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,3-4,3-4,G5 (>140),14.38,0.7748,Tinggi
+360,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),13.07,0.2139,Rendah
+361,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,1-2,G5 (>140),12.0,0.6595,Tinggi
+362,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),11.0,0.5891,Tinggi
+363,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Kumpul kebo (facto union),5-6,3-4,G2 (110-120),11.33,0.2529,Rendah
+364,Journalism & Communication,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,5-6,G2 (110-120),11.83,0.3476,Sedang
+365,Nursing,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,5-6,1-2,G3 (120-130),13.4,0.7855,Tinggi
+366,Communication Design,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,1-2,3-4,G5 (>140),12.5,0.8166,Tinggi
+367,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,1-2,3-4,G3 (120-130),11.8,0.7304,Tinggi
+368,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,1-2,3-4,G5 (>140),15.33,0.6966,Tinggi
+369,Animation & Multimedia Design,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,0,0,G4 (130-140),0.0,0.572,Tinggi
+370,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,3-4,G3 (120-130),12.75,0.2063,Rendah
+371,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,7+,7+,G4 (130-140),12.73,0.1154,Rendah
+372,Equinculture,Menunggak,Berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G4 (130-140),14.17,0.9509,Tinggi
+373,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,3-4,5-6,G3 (120-130),12.33,0.4352,Sedang
+374,Animation & Multimedia Design,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,0,0,G5 (>140),0.0,0.5724,Tinggi
+375,Social Service,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,1-2,1-2,G4 (130-140),10.5,0.9528,Tinggi
+376,Communication Design,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),11.14,0.0674,Rendah
+377,Animation & Multimedia Design,Lunas,Tidak berutang,Penerima,Laki-laki,17-19,Pagi,Lajang,0,0,G3 (120-130),0.0,0.4901,Tinggi
+378,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,3-4,3-4,G3 (120-130),11.0,0.8882,Tinggi
+379,Journalism & Communication,Lunas,Tidak berutang,Penerima,Laki-laki,17-19,Pagi,Lajang,3-4,5-6,G1 (<110),12.29,0.1743,Rendah
+380,Management,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,1-2,3-4,G3 (120-130),12.25,0.6715,Tinggi
+381,Communication Design,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,3-4,3-4,G2 (110-120),10.33,0.8101,Tinggi
+382,Informatics Engineering,Lunas,Tidak berutang,Penerima,Laki-laki,20-21,Pagi,Lajang,5-6,5-6,G5 (>140),14.12,0.1695,Rendah
+383,Management,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,0,3-4,G4 (130-140),13.33,0.8743,Tinggi
+384,Management,Lunas,Tidak berutang,Penerima,Laki-laki,22-25,Pagi,Lajang,3-4,3-4,G1 (<110),10.57,0.6724,Tinggi
+385,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,3-4,G4 (130-140),12.0,0.6543,Tinggi
+386,Journalism & Communication,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,7+,G4 (130-140),11.0,0.4202,Sedang
+387,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,3-4,3-4,G1 (<110),11.67,0.83,Tinggi
+388,Tourism,Lunas,Tidak berutang,Penerima,Laki-laki,17-19,Pagi,Lajang,3-4,3-4,G3 (120-130),12.0,0.5178,Tinggi
+389,Tourism,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,3-4,1-2,G2 (110-120),13.0,0.8321,Tinggi
+390,Equinculture,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,5-6,3-4,G1 (<110),11.33,0.8047,Tinggi
+391,Veterinary Nursing,Menunggak,Berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,0,0,G4 (130-140),0.0,1.0,Tinggi
+392,Management (malam),Lunas,Tidak berutang,Bukan penerima,Laki-laki,31+,Malam,Menikah,3-4,3-4,G3 (120-130),11.33,0.7715,Tinggi
+393,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,1-2,G1 (<110),10.5,0.8926,Tinggi
+394,Nursing,Lunas,Tidak berutang,Penerima,Laki-laki,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),12.42,0.1172,Rendah
+395,Nursing,Lunas,Tidak berutang,Penerima,Laki-laki,20-21,Pagi,Lajang,0,0,G3 (120-130),0.0,0.9998,Tinggi
+396,Agronomy,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,3-4,1-2,G3 (120-130),11.5,0.9319,Tinggi
+397,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Penerima,Laki-laki,17-19,Pagi,Lajang,5-6,5-6,G2 (110-120),12.71,0.0459,Rendah
+398,Basic Education,Lunas,Tidak berutang,Bukan penerima,Laki-laki,31+,Pagi,Lajang,5-6,5-6,G2 (110-120),11.8,0.7507,Tinggi
+399,Veterinary Nursing,Menunggak,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,5-6,3-4,G1 (<110),14.8,0.8765,Tinggi
+400,Communication Design,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,3-4,G4 (130-140),11.0,0.7135,Tinggi
+401,Agronomy,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,3-4,3-4,G4 (130-140),10.5,0.5545,Tinggi
+402,Communication Design,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,5-6,3-4,G4 (130-140),11.5,0.3437,Sedang
+403,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,3-4,1-2,G2 (110-120),11.5,0.9262,Tinggi
+404,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,3-4,1-2,G4 (130-140),14.0,0.9924,Tinggi
+405,Communication Design,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),10.8,0.2473,Rendah
+406,Management,Lunas,Berutang,Penerima,Laki-laki,22-25,Pagi,Lajang,5-6,1-2,G2 (110-120),11.0,0.7332,Tinggi
+407,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),14.71,0.3069,Sedang
+408,Communication Design,Lunas,Tidak berutang,Penerima,Laki-laki,22-25,Pagi,Lajang,5-6,5-6,G1 (<110),12.17,0.056,Rendah
+409,Communication Design,Lunas,Tidak berutang,Bukan penerima,Laki-laki,31+,Pagi,Lajang,5-6,3-4,G1 (<110),16.5,0.5666,Tinggi
+410,Nursing,Lunas,Tidak berutang,Bukan penerima,Laki-laki,26-30,Pagi,Lajang,7+,7+,G3 (120-130),14.09,0.0944,Rendah
+411,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,0,1-2,G3 (120-130),10.0,0.9961,Tinggi
+412,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,5-6,5-6,G2 (110-120),13.71,0.3182,Sedang
+413,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,3-4,3-4,G4 (130-140),14.67,0.8088,Tinggi
+414,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,3-4,3-4,G3 (120-130),13.25,0.6414,Tinggi
+415,Informatics Engineering,Lunas,Berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,1-2,1-2,G2 (110-120),11.0,0.9977,Tinggi
+416,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,0,1-2,G4 (130-140),11.67,0.9848,Tinggi
+417,Agronomy,Lunas,Tidak berutang,Penerima,Laki-laki,17-19,Pagi,Lajang,3-4,3-4,G4 (130-140),12.5,0.2824,Rendah
+418,Animation & Multimedia Design,Lunas,Berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,7+,7+,G3 (120-130),11.91,0.9811,Tinggi
+419,Journalism & Communication,Menunggak,Tidak berutang,Bukan penerima,Laki-laki,26-30,Pagi,Lajang,5-6,5-6,G4 (130-140),13.8,0.8328,Tinggi
+420,Agronomy,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,5-6,5-6,G4 (130-140),11.78,0.1469,Rendah
+421,Animation & Multimedia Design,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,0,0,G2 (110-120),0.0,0.6947,Tinggi
+422,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,5-6,5-6,G2 (110-120),12.0,0.1902,Rendah
+423,Equinculture,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,3-4,3-4,G5 (>140),12.0,0.7994,Tinggi
+424,Agronomy,Lunas,Berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,7+,7+,G3 (120-130),11.44,0.6798,Tinggi
+425,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,3-4,0,G2 (110-120),0.0,0.9964,Tinggi
+426,Journalism & Communication,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,5-6,3-4,G3 (120-130),10.67,0.8236,Tinggi
+427,Management,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,1-2,3-4,G3 (120-130),12.33,0.7105,Tinggi
+428,Journalism & Communication,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,3-4,3-4,G3 (120-130),12.33,0.9269,Tinggi
+429,Journalism & Communication,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,5-6,G4 (130-140),12.4,0.3683,Sedang
+430,Management (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Malam,Menikah,3-4,3-4,G2 (110-120),12.5,0.64,Tinggi
+431,Agronomy,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,7+,5-6,G3 (120-130),13.4,0.1739,Rendah
+432,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,3-4,3-4,G3 (120-130),13.0,0.8391,Tinggi
+433,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Menikah,0,3-4,G2 (110-120),11.67,0.8541,Tinggi
+434,Social Service (malam),Lunas,Tidak berutang,Bukan penerima,Laki-laki,31+,Malam,Lajang,5-6,3-4,G1 (<110),11.0,0.7338,Tinggi
+435,Nursing,Lunas,Tidak berutang,Bukan penerima,Laki-laki,31+,Pagi,Lajang,5-6,3-4,G1 (<110),12.6,0.7156,Tinggi
+436,Animation & Multimedia Design,Menunggak,Berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,0,0,G2 (110-120),0.0,0.9716,Tinggi
+437,Animation & Multimedia Design,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,7+,7+,G3 (120-130),13.08,0.0196,Rendah
+438,Management,Lunas,Tidak berutang,Bukan penerima,Laki-laki,26-30,Pagi,Lajang,3-4,1-2,G5 (>140),13.0,0.9089,Tinggi
+439,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,3-4,1-2,G5 (>140),16.0,0.925,Tinggi
+440,Agronomy,Lunas,Tidak berutang,Penerima,Laki-laki,20-21,Pagi,Lajang,5-6,5-6,G4 (130-140),12.3,0.0527,Rendah
+441,Equinculture,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,1-2,G5 (>140),11.0,0.9278,Tinggi
+442,Tourism,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,5-6,5-6,G5 (>140),12.2,0.2052,Rendah
+443,Animation & Multimedia Design,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,0,0,G2 (110-120),0.0,0.6842,Tinggi
+444,Management,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,3-4,1-2,G3 (120-130),12.5,0.8803,Tinggi
+445,Journalism & Communication,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,3-4,3-4,G3 (120-130),10.25,0.8748,Tinggi
+446,Management,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,1-2,G3 (120-130),13.5,0.5509,Tinggi
+447,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,5-6,G5 (>140),12.42,0.372,Sedang
+448,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,3-4,1-2,G3 (120-130),10.0,0.9786,Tinggi
+449,Equinculture,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),13.0,0.0836,Rendah
+450,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,3-4,G4 (130-140),10.75,0.7942,Tinggi
+451,Equinculture,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G1 (<110),15.14,0.1208,Rendah
+452,Agronomy,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,3-4,G4 (130-140),11.5,0.5311,Tinggi
+453,Communication Design,Lunas,Tidak berutang,Penerima,Perempuan,20-21,Pagi,Lajang,5-6,5-6,G5 (>140),14.33,0.0403,Rendah
+454,Informatics Engineering,Lunas,Berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,3-4,3-4,G3 (120-130),11.33,0.964,Tinggi
+455,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,3-4,1-2,G5 (>140),10.5,0.9168,Tinggi
+456,Animation & Multimedia Design,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,0,0,G5 (>140),0.0,0.4838,Tinggi
+457,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,1-2,G2 (110-120),10.67,0.6438,Tinggi
+458,Social Service,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,1-2,0,G3 (120-130),0.0,0.9915,Tinggi
+459,Social Service (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,26-30,Malam,Lajang,3-4,5-6,G1 (<110),11.2,0.3752,Sedang
+460,Management,Lunas,Berutang,Bukan penerima,Perempuan,31+,Pagi,Lajang,5-6,5-6,G4 (130-140),12.2,0.4241,Sedang
+461,Management (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,26-30,Malam,Lajang,3-4,3-4,G4 (130-140),11.25,0.4766,Tinggi
+462,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,3-4,3-4,G1 (<110),12.67,0.6474,Tinggi
+463,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,1-2,1-2,G1 (<110),11.0,0.9466,Tinggi
+464,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),12.2,0.4859,Tinggi
+465,Basic Education,Menunggak,Berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,5-6,5-6,G1 (<110),13.17,0.963,Tinggi
+466,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,1-2,1-2,G2 (110-120),12.0,0.9524,Tinggi
+467,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,1-2,3-4,G3 (120-130),12.0,0.5655,Tinggi
+468,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),12.0,0.5819,Tinggi
+469,Tourism,Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,3-4,3-4,G2 (110-120),11.33,0.7908,Tinggi
+470,Communication Design,Lunas,Tidak berutang,Bukan penerima,Perempuan,26-30,Pagi,Lajang,7+,7+,G2 (110-120),11.9,0.1593,Rendah
+471,Nursing,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,7+,7+,G3 (120-130),12.2,0.0501,Rendah
+472,Management,Lunas,Tidak berutang,Penerima,Laki-laki,17-19,Pagi,Lajang,3-4,3-4,G2 (110-120),11.75,0.1729,Rendah
+473,Management (malam),Lunas,Tidak berutang,Bukan penerima,Laki-laki,26-30,Malam,Lajang,3-4,5-6,G5 (>140),14.33,0.294,Rendah
+474,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,5-6,3-4,G3 (120-130),13.0,0.4051,Sedang
+475,Communication Design,Lunas,Tidak berutang,Bukan penerima,Laki-laki,26-30,Pagi,Lajang,7+,7+,G3 (120-130),12.14,0.21,Rendah
+476,Nursing,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,5-6,7+,G3 (120-130),13.22,0.0965,Rendah
+477,Basic Education,Lunas,Tidak berutang,Penerima,Laki-laki,20-21,Pagi,Lajang,5-6,5-6,G2 (110-120),12.5,0.2042,Rendah
+478,Nursing,Lunas,Tidak berutang,Bukan penerima,Laki-laki,31+,Pagi,Menikah,7+,7+,G1 (<110),11.64,0.3842,Sedang
+479,Informatics Engineering,Lunas,Berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,3-4,5-6,G3 (120-130),11.29,0.789,Tinggi
+480,Management (malam),Lunas,Tidak berutang,Bukan penerima,Laki-laki,31+,Malam,Menikah,3-4,3-4,G2 (110-120),12.5,0.7029,Tinggi
+481,Tourism,Lunas,Tidak berutang,Bukan penerima,Laki-laki,26-30,Pagi,Lajang,5-6,3-4,G1 (<110),11.25,0.3741,Sedang
+482,Agronomy,Lunas,Berutang,Bukan penerima,Laki-laki,26-30,Pagi,Lajang,0,0,G4 (130-140),0.0,0.9997,Tinggi
+483,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,5-6,3-4,G3 (120-130),12.0,0.7243,Tinggi
+484,Management,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,5-6,3-4,G2 (110-120),10.0,0.5917,Tinggi
+485,Informatics Engineering,Lunas,Berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,0,0,G5 (>140),0.0,0.9997,Tinggi
+486,Nursing,Lunas,Berutang,Bukan penerima,Laki-laki,26-30,Pagi,Lajang,3-4,5-6,G3 (120-130),13.5,0.7362,Tinggi
+487,Advertising & Marketing Mgmt,Menunggak,Berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,3-4,3-4,G1 (<110),13.4,0.9839,Tinggi
+488,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,0,0,G1 (<110),0.0,0.998,Tinggi
+489,Oral Hygiene,Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Pagi,Cerai,7+,7+,G3 (120-130),12.04,0.1308,Rendah
+490,Oral Hygiene,Lunas,Tidak berutang,Penerima,Perempuan,26-30,Pagi,Menikah,0,0,G2 (110-120),0.0,0.9997,Tinggi
+491,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,3-4,G3 (120-130),11.75,0.4791,Tinggi
+492,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,3-4,3-4,G1 (<110),13.67,0.6917,Tinggi
+493,Equinculture,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,1-2,1-2,G3 (120-130),10.5,0.9497,Tinggi
+494,Veterinary Nursing,Menunggak,Tidak berutang,Bukan penerima,Perempuan,26-30,Pagi,Lajang,5-6,5-6,G2 (110-120),14.5,0.6692,Tinggi
+495,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,7+,7+,G3 (120-130),14.01,0.1096,Rendah
+496,Social Service,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,1-2,3-4,G2 (110-120),13.33,0.7856,Tinggi
+497,Nursing,Lunas,Berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,7+,5-6,G1 (<110),11.81,0.5153,Tinggi
+498,Agronomy,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,0,0,G2 (110-120),0.0,0.9987,Tinggi
+499,Agronomy,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,3-4,3-4,G3 (120-130),12.0,0.4948,Tinggi
+500,Social Service (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Malam,Lajang,7+,5-6,G1 (<110),10.83,0.2446,Rendah
+501,Social Service (malam),Lunas,Tidak berutang,Penerima,Perempuan,26-30,Malam,Lajang,3-4,3-4,G2 (110-120),11.67,0.6495,Tinggi
+502,Management (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Malam,Lajang,3-4,3-4,G4 (130-140),11.25,0.7593,Tinggi
+503,Nursing,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,5-6,G2 (110-120),12.86,0.7273,Tinggi
+504,Nursing,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,5-6,7+,G3 (120-130),11.24,0.051,Rendah
+505,Animation & Multimedia Design,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,0,0,G4 (130-140),0.0,0.3992,Sedang
+506,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,5-6,G3 (120-130),12.6,0.3368,Sedang
+507,Journalism & Communication,Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,3-4,1-2,G1 (<110),11.0,0.9626,Tinggi
+508,Social Service,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,5-6,G3 (120-130),12.67,0.056,Rendah
+509,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,3-4,3-4,G2 (110-120),11.0,0.5293,Tinggi
+510,Management (malam),Lunas,Tidak berutang,Bukan penerima,Laki-laki,26-30,Malam,Cerai,0,0,G3 (120-130),0.0,0.9983,Tinggi
+511,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),14.14,0.067,Rendah
+512,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,5-6,G3 (120-130),12.12,0.3178,Sedang
+513,Management,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,3-4,3-4,G2 (110-120),13.86,0.1037,Rendah
+514,Journalism & Communication,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,0,3-4,G2 (110-120),11.0,0.9686,Tinggi
+515,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G1 (<110),14.6,0.1028,Rendah
+516,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),13.7,0.3565,Sedang
+517,Communication Design,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G4 (130-140),12.83,0.0628,Rendah
+518,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,3-4,G3 (120-130),11.0,0.2912,Rendah
+519,Agronomy,Menunggak,Berutang,Bukan penerima,Perempuan,31+,Pagi,Menikah,5-6,5-6,G2 (110-120),12.83,0.7327,Tinggi
+520,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,3-4,1-2,G2 (110-120),11.0,0.7831,Tinggi
+521,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Pagi,Menikah,3-4,5-6,G1 (<110),12.2,0.424,Sedang
+522,Veterinary Nursing,Lunas,Tidak berutang,Penerima,Perempuan,22-25,Pagi,Lajang,3-4,1-2,G1 (<110),11.33,0.867,Tinggi
+523,Management (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Malam,Menikah,1-2,3-4,G2 (110-120),11.0,0.9042,Tinggi
+524,Social Service (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Malam,Cerai,5-6,3-4,G1 (<110),12.5,0.429,Sedang
+525,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Pagi,Menikah,3-4,5-6,G4 (130-140),13.0,0.2198,Rendah
+526,Management (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,26-30,Malam,Menikah,5-6,7+,G2 (110-120),11.33,0.5301,Tinggi
+527,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Pagi,Lajang,7+,7+,G2 (110-120),11.67,0.1787,Rendah
+528,Social Service (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Malam,Lajang,5-6,3-4,G1 (<110),11.5,0.5304,Tinggi
+529,Social Service,Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,7+,5-6,G2 (110-120),11.2,0.3974,Sedang
+530,Management (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Malam,Lajang,3-4,5-6,G5 (>140),12.0,0.3416,Sedang
+531,Management (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Malam,Menikah,7+,7+,G2 (110-120),11.44,0.0934,Rendah
+532,Social Service (malam),Lunas,Tidak berutang,Penerima,Perempuan,31+,Malam,Pisah secara hukum,5-6,5-6,G2 (110-120),11.8,0.0908,Rendah
+533,Social Service (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Malam,Lajang,3-4,0,G2 (110-120),0.0,0.9934,Tinggi
+534,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,1-2,1-2,G3 (120-130),13.67,0.997,Tinggi
+535,Management (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Malam,Menikah,3-4,3-4,G3 (120-130),10.75,0.4886,Tinggi
+536,Oral Hygiene,Lunas,Tidak berutang,Bukan penerima,Perempuan,26-30,Pagi,Menikah,7+,7+,G5 (>140),12.3,0.0984,Rendah
+537,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Pagi,Menikah,5-6,3-4,G1 (<110),12.33,0.4867,Tinggi
+538,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,0,0,G4 (130-140),0.0,0.9999,Tinggi
+539,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,3-4,G4 (130-140),13.0,0.3305,Sedang
+540,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,3-4,3-4,G1 (<110),11.5,0.8516,Tinggi
+541,Tourism,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,5-6,G3 (120-130),11.2,0.301,Sedang
+542,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,3-4,3-4,G2 (110-120),11.5,0.3231,Sedang
+543,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,7+,7+,G3 (120-130),12.71,0.1607,Rendah
+544,Management,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,1-2,3-4,G3 (120-130),11.75,0.4198,Sedang
+545,Journalism & Communication,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G4 (130-140),12.57,0.097,Rendah
+546,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,7+,G3 (120-130),12.76,0.1724,Rendah
+547,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,3-4,G3 (120-130),10.25,0.3355,Sedang
+548,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,1-2,3-4,G2 (110-120),10.86,0.8127,Tinggi
+549,Journalism & Communication,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G4 (130-140),14.0,0.0673,Rendah
+550,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),11.9,0.4127,Sedang
+551,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Penerima,Laki-laki,20-21,Pagi,Lajang,5-6,3-4,G2 (110-120),10.57,0.3136,Sedang
+552,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,31+,Pagi,Lajang,3-4,3-4,G5 (>140),13.67,0.8835,Tinggi
+553,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,5-6,5-6,G5 (>140),11.6,0.3513,Sedang
+554,Informatics Engineering,Menunggak,Berutang,Bukan penerima,Laki-laki,26-30,Pagi,Lajang,0,0,G3 (120-130),0.0,1.0,Tinggi
+555,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Pagi,Menikah,5-6,3-4,G1 (<110),12.0,0.4897,Tinggi
+556,Basic Education,Lunas,Tidak berutang,Penerima,Perempuan,20-21,Pagi,Lajang,5-6,5-6,G3 (120-130),12.83,0.3894,Sedang
+557,Social Service,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G4 (130-140),11.67,0.0597,Rendah
+558,Journalism & Communication,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),12.5,0.1011,Rendah
+559,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G5 (>140),12.38,0.2511,Rendah
+560,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,3-4,3-4,G2 (110-120),13.33,0.5196,Tinggi
+561,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,3-4,3-4,G2 (110-120),11.75,0.3339,Sedang
+562,Social Service,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,3-4,G2 (110-120),11.67,0.4382,Sedang
+563,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,7+,G2 (110-120),13.84,0.0566,Rendah
+564,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,7+,5-6,G4 (130-140),13.2,0.3914,Sedang
+565,Basic Education,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,5-6,3-4,G3 (120-130),11.5,0.5388,Tinggi
+566,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,5-6,G1 (<110),11.77,0.1941,Rendah
+567,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,3-4,G3 (120-130),10.75,0.2498,Rendah
+568,Equinculture,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,3-4,1-2,G1 (<110),13.0,0.7703,Tinggi
+569,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G2 (110-120),11.78,0.158,Rendah
+570,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,1-2,3-4,G2 (110-120),11.33,0.6507,Tinggi
+571,Tourism,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,5-6,3-4,G3 (120-130),14.67,0.5669,Tinggi
+572,Communication Design,Lunas,Tidak berutang,Penerima,Laki-laki,20-21,Pagi,Lajang,3-4,1-2,G3 (120-130),11.33,0.9115,Tinggi
+573,Social Service,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),10.83,0.0498,Rendah
+574,Nursing,Lunas,Tidak berutang,Penerima,Laki-laki,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),11.2,0.4231,Sedang
+575,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,26-30,Pagi,Lajang,3-4,3-4,G4 (130-140),11.0,0.7943,Tinggi
+576,Management,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,3-4,3-4,G2 (110-120),11.0,0.662,Tinggi
+577,Management (malam),Lunas,Berutang,Bukan penerima,Laki-laki,22-25,Malam,Lajang,7+,7+,G3 (120-130),12.56,0.7659,Tinggi
+578,Agronomy,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,5-6,5-6,G4 (130-140),12.14,0.3421,Sedang
+579,Journalism & Communication,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,5-6,3-4,G3 (120-130),12.0,0.6878,Tinggi
+580,Animation & Multimedia Design,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,0,0,G2 (110-120),0.0,0.574,Tinggi
+581,Social Service (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Malam,Lajang,7+,7+,G4 (130-140),11.57,0.7702,Tinggi
+582,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,3-4,3-4,G5 (>140),12.2,0.5501,Tinggi
+583,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Pagi,Menikah,3-4,3-4,G5 (>140),11.5,0.4213,Sedang
+584,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,3-4,3-4,G2 (110-120),12.0,0.43,Sedang
+585,Management (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,26-30,Malam,Cerai,3-4,5-6,G4 (130-140),10.4,0.3193,Sedang
+586,Management (malam),Lunas,Tidak berutang,Penerima,Perempuan,31+,Malam,Menikah,3-4,5-6,G1 (<110),11.8,0.2388,Rendah
+587,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,26-30,Pagi,Lajang,5-6,5-6,G2 (110-120),12.0,0.2414,Rendah
+588,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,26-30,Pagi,Menikah,7+,7+,G4 (130-140),11.6,0.0929,Rendah
+589,Management (malam),Lunas,Berutang,Bukan penerima,Laki-laki,22-25,Malam,Menikah,3-4,3-4,G4 (130-140),12.0,0.7416,Tinggi
+590,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,7+,7+,G4 (130-140),13.68,0.1481,Rendah
+591,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,5-6,5-6,G2 (110-120),12.62,0.175,Rendah
+592,Nursing,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),12.8,0.1487,Rendah
+593,Communication Design,Lunas,Berutang,Bukan penerima,Perempuan,31+,Pagi,Lajang,5-6,5-6,G1 (<110),10.17,0.4848,Tinggi
+594,Tourism,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,5-6,5-6,G2 (110-120),12.4,0.1463,Rendah
+595,Animation & Multimedia Design,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,1-2,G2 (110-120),10.0,0.9829,Tinggi
+596,Informatics Engineering,Lunas,Berutang,Penerima,Laki-laki,31+,Pagi,Kumpul kebo (facto union),1-2,1-2,G2 (110-120),11.0,0.9876,Tinggi
+597,Management,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,5-6,3-4,G1 (<110),11.43,0.5139,Tinggi
+598,Journalism & Communication,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,0,1-2,G4 (130-140),10.0,0.9968,Tinggi
+599,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,3-4,3-4,G4 (130-140),10.43,0.7487,Tinggi
+600,Advertising & Marketing Mgmt,Menunggak,Berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,5-6,3-4,G3 (120-130),13.0,0.9756,Tinggi
+601,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,1-2,1-2,G5 (>140),10.0,0.9748,Tinggi
+602,Social Service (malam),Lunas,Tidak berutang,Bukan penerima,Laki-laki,26-30,Malam,Lajang,5-6,5-6,G3 (120-130),11.67,0.0663,Rendah
+603,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,1-2,3-4,G3 (120-130),12.6,0.933,Tinggi
+604,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,3-4,5-6,G4 (130-140),12.0,0.151,Rendah
+605,Management (malam),Lunas,Tidak berutang,Bukan penerima,Laki-laki,26-30,Malam,Lajang,1-2,3-4,G2 (110-120),12.0,0.8209,Tinggi
+606,Nursing,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,7+,7+,G4 (130-140),14.06,0.0575,Rendah
+607,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Menikah,3-4,3-4,G3 (120-130),11.71,0.3719,Sedang
+608,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,1-2,3-4,G3 (120-130),11.33,0.6813,Tinggi
+609,Social Service,Lunas,Tidak berutang,Penerima,Perempuan,20-21,Pagi,Lajang,1-2,5-6,G1 (<110),12.4,0.2326,Rendah
+610,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,3-4,G2 (110-120),14.5,0.4082,Sedang
+611,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,0,3-4,G3 (120-130),13.25,0.6499,Tinggi
+612,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,5-6,G3 (120-130),13.6,0.1278,Rendah
+613,Management (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Malam,Menikah,5-6,3-4,G2 (110-120),11.25,0.3436,Sedang
+614,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),11.8,0.5318,Tinggi
+615,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,3-4,G5 (>140),14.0,0.3718,Sedang
+616,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,1-2,0,G4 (130-140),0.0,0.9957,Tinggi
+617,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,5-6,G3 (120-130),14.78,0.2922,Rendah
+618,Journalism & Communication,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G5 (>140),12.5,0.0768,Rendah
+619,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,5-6,1-2,G1 (<110),11.0,0.6896,Tinggi
+620,Management (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,26-30,Malam,Lajang,7+,7+,G3 (120-130),10.33,0.92,Tinggi
+621,Oral Hygiene,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,7+,G2 (110-120),12.81,0.1158,Rendah
+622,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,5-6,G2 (110-120),13.62,0.3565,Sedang
+623,Management (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Malam,Lajang,5-6,5-6,G5 (>140),12.12,0.1632,Rendah
+624,Nursing,Lunas,Berutang,Bukan penerima,Perempuan,26-30,Pagi,Lajang,3-4,5-6,G3 (120-130),13.5,0.8113,Tinggi
+625,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Pagi,Cerai,5-6,5-6,G1 (<110),13.13,0.7023,Tinggi
+626,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,5-6,G5 (>140),11.8,0.7115,Tinggi
+627,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,3-4,1-2,G3 (120-130),11.5,0.5348,Tinggi
+628,Management (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,26-30,Malam,Lajang,5-6,3-4,G3 (120-130),10.25,0.3219,Sedang
+629,Nursing,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,7+,7+,G3 (120-130),12.77,0.065,Rendah
+630,Social Service,Lunas,Berutang,Bukan penerima,Laki-laki,26-30,Pagi,Lajang,7+,1-2,G3 (120-130),10.0,0.9728,Tinggi
+631,Agronomy,Lunas,Tidak berutang,Bukan penerima,Laki-laki,26-30,Pagi,Lajang,0,0,G4 (130-140),0.0,0.9992,Tinggi
+632,Management,Lunas,Tidak berutang,Penerima,Laki-laki,17-19,Pagi,Lajang,3-4,3-4,G2 (110-120),12.25,0.2045,Rendah
+633,Equinculture,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,5-6,1-2,G4 (130-140),15.0,0.8616,Tinggi
+634,Journalism & Communication,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,1-2,3-4,G3 (120-130),11.25,0.9433,Tinggi
+635,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,1-2,3-4,G2 (110-120),10.33,0.839,Tinggi
+636,Management (malam),Lunas,Tidak berutang,Bukan penerima,Laki-laki,31+,Malam,Menikah,5-6,5-6,G5 (>140),14.6,0.1979,Rendah
+637,Nursing,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,5-6,7+,G2 (110-120),13.48,0.1903,Rendah
+638,Agronomy,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,7+,7+,G3 (120-130),13.11,0.1898,Rendah
+639,Management (malam),Lunas,Tidak berutang,Bukan penerima,Laki-laki,31+,Malam,Lajang,3-4,3-4,G4 (130-140),12.75,0.6038,Tinggi
+640,Veterinary Nursing,Menunggak,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),13.67,0.7874,Tinggi
+641,Management (malam),Lunas,Tidak berutang,Bukan penerima,Laki-laki,31+,Malam,Lajang,1-2,3-4,G3 (120-130),11.33,0.9171,Tinggi
+642,Nursing,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,5-6,5-6,G4 (130-140),12.16,0.5593,Tinggi
+643,Advertising & Marketing Mgmt,Lunas,Berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),13.2,0.4841,Tinggi
+644,Tourism,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,5-6,3-4,G2 (110-120),11.8,0.4979,Tinggi
+645,Communication Design,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),12.14,0.1039,Rendah
+646,Nursing,Lunas,Tidak berutang,Bukan penerima,Laki-laki,31+,Pagi,Menikah,5-6,0,G1 (<110),0.0,0.998,Tinggi
+647,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,0,0,G3 (120-130),0.0,0.9992,Tinggi
+648,Management,Menunggak,Berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,3-4,5-6,G2 (110-120),10.5,0.9361,Tinggi
+649,Management,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,0,0,G2 (110-120),0.0,0.9976,Tinggi
+650,Nursing,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,7+,7+,G3 (120-130),13.15,0.2109,Rendah
+651,Equinculture,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,1-2,5-6,G2 (110-120),11.4,0.4639,Tinggi
+652,Agronomy,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,3-4,3-4,G5 (>140),12.75,0.7859,Tinggi
+653,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,3-4,G3 (120-130),12.0,0.7878,Tinggi
+654,Animation & Multimedia Design,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,0,0,G3 (120-130),0.0,0.6341,Tinggi
+655,Animation & Multimedia Design,Lunas,Berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,0,0,G2 (110-120),0.0,0.7689,Tinggi
+656,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,1-2,3-4,G3 (120-130),11.6,0.9254,Tinggi
+657,Informatics Engineering,Lunas,Berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,7+,5-6,G1 (<110),11.83,0.5166,Tinggi
+658,Informatics Engineering,Menunggak,Tidak berutang,Penerima,Laki-laki,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),14.2,0.5977,Tinggi
+659,Social Service,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,1-2,1-2,G3 (120-130),13.0,0.9494,Tinggi
+660,Journalism & Communication,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G4 (130-140),11.2,0.1318,Rendah
+661,Social Service,Lunas,Berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,3-4,1-2,G4 (130-140),12.5,0.9415,Tinggi
+662,Basic Education,Menunggak,Berutang,Bukan penerima,Perempuan,31+,Pagi,Cerai,7+,5-6,G1 (<110),12.67,0.9474,Tinggi
+663,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,26-30,Pagi,Lajang,3-4,3-4,G5 (>140),12.8,0.7211,Tinggi
+664,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,3-4,G1 (<110),13.25,0.4483,Sedang
+665,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,5-6,G4 (130-140),11.8,0.1677,Rendah
+666,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,1-2,3-4,G5 (>140),11.25,0.4547,Sedang
+667,Agronomy,Lunas,Tidak berutang,Bukan penerima,Laki-laki,31+,Pagi,Lajang,5-6,5-6,G4 (130-140),12.14,0.3198,Sedang
+668,Management,Lunas,Tidak berutang,Bukan penerima,Laki-laki,26-30,Pagi,Kumpul kebo (facto union),5-6,5-6,G2 (110-120),10.2,0.1452,Rendah
+669,Equinculture,Lunas,Tidak berutang,Bukan penerima,Laki-laki,31+,Pagi,Lajang,1-2,3-4,G3 (120-130),14.0,0.9405,Tinggi
+670,Tourism,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,1-2,G3 (120-130),10.5,0.8548,Tinggi
+671,Communication Design,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),11.4,0.2909,Rendah
+672,Management,Lunas,Berutang,Penerima,Laki-laki,20-21,Pagi,Lajang,5-6,3-4,G2 (110-120),12.83,0.4809,Tinggi
+673,Management,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,1-2,1-2,G3 (120-130),12.5,0.8855,Tinggi
+674,Agronomy,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,1-2,0,G2 (110-120),0.0,0.9981,Tinggi
+675,Informatics Engineering,Lunas,Tidak berutang,Penerima,Laki-laki,22-25,Pagi,Lajang,5-6,3-4,G4 (130-140),14.0,0.3587,Sedang
+676,Tourism,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,5-6,1-2,G3 (120-130),11.5,0.7983,Tinggi
+677,Informatics Engineering,Lunas,Tidak berutang,Penerima,Laki-laki,26-30,Pagi,Lajang,3-4,5-6,G3 (120-130),12.43,0.474,Tinggi
+678,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,26-30,Pagi,Lajang,5-6,3-4,G3 (120-130),15.6,0.3062,Sedang
+679,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,3-4,G3 (120-130),12.0,0.4186,Sedang
+680,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,5-6,5-6,G2 (110-120),11.6,0.5508,Tinggi
+681,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,3-4,1-2,G5 (>140),13.5,0.8534,Tinggi
+682,Oral Hygiene,Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,3-4,3-4,G1 (<110),11.67,0.9788,Tinggi
+683,Nursing,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G1 (<110),12.39,0.119,Rendah
+684,Agronomy,Lunas,Tidak berutang,Penerima,Laki-laki,20-21,Pagi,Lajang,3-4,3-4,G5 (>140),11.67,0.6527,Tinggi
+685,Agronomy,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),11.33,0.1076,Rendah
+686,Nursing,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),12.86,0.2867,Rendah
+687,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,7+,7+,G3 (120-130),12.82,0.0805,Rendah
+688,Agronomy,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,5-6,1-2,G2 (110-120),11.5,0.8422,Tinggi
+689,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,0,1-2,G3 (120-130),15.0,0.9873,Tinggi
+690,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,5-6,G4 (130-140),13.25,0.3834,Sedang
+691,Communication Design,Lunas,Tidak berutang,Bukan penerima,Laki-laki,31+,Pagi,Lajang,7+,7+,G1 (<110),11.86,0.9829,Tinggi
+692,Tourism,Lunas,Tidak berutang,Penerima,Laki-laki,17-19,Pagi,Lajang,5-6,3-4,G3 (120-130),11.67,0.3196,Sedang
+693,Social Service,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,3-4,3-4,G2 (110-120),11.33,0.6078,Tinggi
+694,Tourism,Lunas,Tidak berutang,Penerima,Perempuan,20-21,Pagi,Lajang,5-6,5-6,G2 (110-120),15.0,0.0532,Rendah
+695,Social Service,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,3-4,3-4,G1 (<110),10.75,0.1852,Rendah
+696,Basic Education,Lunas,Berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,7+,5-6,G1 (<110),12.5,0.6723,Tinggi
+697,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),13.43,0.0758,Rendah
+698,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,3-4,5-6,G2 (110-120),13.82,0.49,Tinggi
+699,Communication Design,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,1-2,0,G3 (120-130),0.0,0.9993,Tinggi
+700,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Pagi,Menikah,5-6,5-6,G2 (110-120),11.25,0.7453,Tinggi
+701,Tourism,Lunas,Tidak berutang,Penerima,Perempuan,20-21,Pagi,Lajang,3-4,3-4,G3 (120-130),11.0,0.642,Tinggi
+702,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Pagi,Menikah,3-4,3-4,G4 (130-140),11.86,0.3989,Sedang
+703,Social Service,Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,3-4,3-4,G4 (130-140),13.67,0.5348,Tinggi
+704,Journalism & Communication,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,5-6,G4 (130-140),11.6,0.301,Sedang
+705,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,3-4,3-4,G2 (110-120),13.0,0.5918,Tinggi
+706,Animation & Multimedia Design,Lunas,Berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,7+,7+,G4 (130-140),11.7,0.5478,Tinggi
+707,Management,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,1-2,0,G3 (120-130),0.0,0.998,Tinggi
+708,Agronomy,Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,5-6,3-4,G4 (130-140),11.25,0.4865,Tinggi
+709,Management,Lunas,Berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,1-2,1-2,G2 (110-120),10.0,0.9623,Tinggi
+710,Tourism,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,3-4,G3 (120-130),12.5,0.3927,Sedang
+711,Tourism,Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,3-4,1-2,G3 (120-130),13.5,0.8162,Tinggi
+712,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Pagi,Menikah,3-4,3-4,G3 (120-130),13.38,0.4546,Sedang
+713,Nursing,Lunas,Tidak berutang,Penerima,Perempuan,20-21,Pagi,Lajang,0,0,G1 (<110),0.0,0.9985,Tinggi
+714,Journalism & Communication,Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Pagi,Cerai,5-6,5-6,G4 (130-140),12.6,0.3663,Sedang
+715,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,3-4,G2 (110-120),10.5,0.7194,Tinggi
+716,Oral Hygiene,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,0,1-2,G2 (110-120),11.67,0.984,Tinggi
+717,Management (malam),Lunas,Tidak berutang,Penerima,Perempuan,31+,Malam,Cerai,5-6,5-6,G4 (130-140),11.4,0.0642,Rendah
+718,Animation & Multimedia Design,Lunas,Tidak berutang,Penerima,Laki-laki,17-19,Pagi,Lajang,7+,7+,G3 (120-130),12.82,0.0429,Rendah
+719,Social Service,Lunas,Tidak berutang,Penerima,Perempuan,20-21,Pagi,Lajang,1-2,5-6,G3 (120-130),11.4,0.4198,Sedang
+720,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,7+,7+,G4 (130-140),12.29,0.169,Rendah
+721,Communication Design,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G5 (>140),12.75,0.1105,Rendah
+722,Agronomy,Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,5-6,3-4,G4 (130-140),13.67,0.2478,Rendah
+723,Animation & Multimedia Design,Lunas,Berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,7+,7+,G4 (130-140),11.25,0.9887,Tinggi
+724,Social Service (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Malam,Lajang,5-6,5-6,G2 (110-120),14.0,0.0726,Rendah
+725,Social Service,Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Pagi,Menikah,5-6,5-6,G3 (120-130),13.0,0.0461,Rendah
+726,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G4 (130-140),12.8,0.0899,Rendah
+727,Veterinary Nursing,Lunas,Berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,1-2,3-4,G4 (130-140),11.0,0.6934,Tinggi
+728,Tourism,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,3-4,G1 (<110),12.0,0.5733,Tinggi
+729,Nursing,Lunas,Tidak berutang,Penerima,Perempuan,22-25,Pagi,Lajang,7+,7+,G2 (110-120),13.29,0.1038,Rendah
+730,Management (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Malam,Menikah,7+,7+,G1 (<110),10.44,0.374,Sedang
+731,Oral Hygiene,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,7+,7+,G5 (>140),12.62,0.0889,Rendah
+732,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,3-4,G3 (120-130),11.75,0.2021,Rendah
+733,Communication Design,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,3-4,G3 (120-130),13.33,0.4638,Tinggi
+734,Veterinary Nursing,Menunggak,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G4 (130-140),12.5,0.4208,Sedang
+735,Veterinary Nursing,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,1-2,5-6,G4 (130-140),11.4,0.1588,Rendah
+736,Nursing,Lunas,Tidak berutang,Penerima,Perempuan,22-25,Pagi,Lajang,7+,7+,G2 (110-120),11.97,0.1083,Rendah
+737,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,3-4,G3 (120-130),13.5,0.2479,Rendah
+738,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,7+,7+,G4 (130-140),12.2,0.8356,Tinggi
+739,Tourism,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G2 (110-120),11.6,0.1633,Rendah
+740,Oral Hygiene,Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,5-6,7+,G2 (110-120),12.15,0.3669,Sedang
+741,Oral Hygiene,Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,5-6,7+,G3 (120-130),11.84,0.1506,Rendah
+742,Veterinary Nursing,Menunggak,Tidak berutang,Penerima,Perempuan,31+,Pagi,Cerai,3-4,1-2,G5 (>140),10.0,0.9829,Tinggi
+743,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,1-2,1-2,G3 (120-130),11.0,0.8586,Tinggi
+744,Animation & Multimedia Design,Lunas,Berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,0,0,G5 (>140),0.0,0.7421,Tinggi
+745,Nursing,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,7+,7+,G2 (110-120),13.24,0.0591,Rendah
+746,Tourism,Menunggak,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G2 (110-120),11.8,0.7964,Tinggi
+747,Management (malam),Lunas,Tidak berutang,Penerima,Perempuan,20-21,Malam,Lajang,3-4,3-4,G5 (>140),11.8,0.2205,Rendah
+748,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,3-4,3-4,G1 (<110),11.33,0.9258,Tinggi
+749,Social Service,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,0,3-4,G3 (120-130),11.0,0.6021,Tinggi
+750,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,1-2,1-2,G3 (120-130),14.0,0.9574,Tinggi
+751,Veterinary Nursing,Lunas,Berutang,Bukan penerima,Perempuan,26-30,Pagi,Lajang,5-6,5-6,G5 (>140),12.0,0.4907,Tinggi
+752,Basic Education,Lunas,Berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,3-4,G3 (120-130),10.67,0.9775,Tinggi
+753,Management (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Malam,Lajang,0,0,G2 (110-120),0.0,0.9976,Tinggi
+754,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,3-4,G3 (120-130),11.75,0.446,Sedang
+755,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,3-4,G4 (130-140),11.5,0.3287,Sedang
+756,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,3-4,5-6,G4 (130-140),11.6,0.7274,Tinggi
+757,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,22-25,Pagi,Lajang,3-4,3-4,G2 (110-120),10.25,0.9234,Tinggi
+758,Animation & Multimedia Design,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,0,0,G5 (>140),0.0,0.5808,Tinggi
+759,Journalism & Communication,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G4 (130-140),13.33,0.0988,Rendah
+760,Social Service (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Malam,Menikah,5-6,5-6,G4 (130-140),13.0,0.2191,Rendah
+761,Management (malam),Lunas,Berutang,Bukan penerima,Perempuan,22-25,Malam,Lajang,3-4,3-4,G3 (120-130),12.0,0.7063,Tinggi
+762,Management,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,3-4,3-4,G1 (<110),11.25,0.5023,Tinggi
+763,Social Service,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,3-4,3-4,G1 (<110),11.0,0.7041,Tinggi
+764,Nursing,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,5-6,5-6,G3 (120-130),13.02,0.1968,Rendah
+765,Communication Design,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G4 (130-140),10.38,0.0828,Rendah
+766,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,3-4,3-4,G2 (110-120),12.75,0.4324,Sedang
+767,Animation & Multimedia Design,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,0,0,G4 (130-140),0.0,0.5641,Tinggi
+768,Communication Design,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,1-2,G5 (>140),10.0,0.9342,Tinggi
+769,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,3-4,3-4,G2 (110-120),12.67,0.6374,Tinggi
+770,Tourism,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,5-6,5-6,G4 (130-140),12.6,0.2028,Rendah
+771,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,3-4,3-4,G4 (130-140),12.33,0.8483,Tinggi
+772,Veterinary Nursing,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,3-4,0,G1 (<110),0.0,0.9971,Tinggi
+773,Oral Hygiene,Lunas,Tidak berutang,Penerima,Laki-laki,22-25,Pagi,Lajang,5-6,7+,G1 (<110),11.86,0.1148,Rendah
+774,Management,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,3-4,3-4,G4 (130-140),11.0,0.5668,Tinggi
+775,Agronomy,Lunas,Tidak berutang,Bukan penerima,Laki-laki,26-30,Pagi,Lajang,7+,5-6,G2 (110-120),11.0,0.9579,Tinggi
+776,Informatics Engineering,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,0,1-2,G3 (120-130),10.0,0.9936,Tinggi
+777,Management,Lunas,Berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,3-4,3-4,G4 (130-140),11.25,0.6068,Tinggi
+778,Management (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,26-30,Malam,Cerai,3-4,3-4,G5 (>140),12.0,0.346,Sedang
+779,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,3-4,1-2,G2 (110-120),12.5,0.7695,Tinggi
+780,Journalism & Communication,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,1-2,1-2,G2 (110-120),17.0,0.9802,Tinggi
+781,Advertising & Marketing Mgmt,Lunas,Tidak berutang,Penerima,Perempuan,17-19,Pagi,Lajang,3-4,3-4,G3 (120-130),12.5,0.1887,Rendah
+782,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),12.57,0.2809,Rendah
+783,Management (malam),Lunas,Tidak berutang,Bukan penerima,Perempuan,26-30,Malam,Cerai,3-4,3-4,G5 (>140),12.8,0.4449,Sedang
+784,Social Service,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,3-4,G3 (120-130),10.75,0.4663,Tinggi
+785,Nursing,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,5-6,G2 (110-120),11.83,0.2053,Rendah
+786,Social Service,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,1-2,5-6,G3 (120-130),10.83,0.183,Rendah
+787,Social Service,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,0,0,G3 (120-130),0.0,0.9937,Tinggi
+788,Nursing,Lunas,Tidak berutang,Bukan penerima,Perempuan,31+,Pagi,Menikah,7+,7+,G3 (120-130),12.06,0.1437,Rendah
+789,Management,Lunas,Tidak berutang,Bukan penerima,Perempuan,17-19,Pagi,Lajang,3-4,5-6,G4 (130-140),11.0,0.1248,Rendah
+790,Basic Education,Lunas,Tidak berutang,Bukan penerima,Perempuan,20-21,Pagi,Lajang,5-6,3-4,G2 (110-120),11.67,0.9,Tinggi
+791,Basic Education,Lunas,Tidak berutang,Bukan penerima,Laki-laki,17-19,Pagi,Lajang,5-6,5-6,G3 (120-130),13.0,0.4098,Sedang
+792,Communication Design,Lunas,Tidak berutang,Bukan penerima,Laki-laki,20-21,Pagi,Lajang,3-4,1-2,G3 (120-130),11.33,0.9057,Tinggi
+793,Communication Design,Lunas,Tidak berutang,Penerima,Laki-laki,17-19,Pagi,Lajang,3-4,5-6,G4 (130-140),12.2,0.3056,Sedang
+794,Biofuel Production Tech.,Lunas,Tidak berutang,Bukan penerima,Laki-laki,22-25,Pagi,Lajang,5-6,1-2,G3 (120-130),13.0,0.9954,Tinggi
